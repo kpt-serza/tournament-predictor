@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.log
+*.bak
+*.pem
+*.key
+*.sql.gz
+*.sql
+!database/schema.sql
+node_modules/
+public/app.css
+vendor/
+backups/
+.DS_Store
